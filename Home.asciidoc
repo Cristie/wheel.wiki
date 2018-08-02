@@ -1,1 +1,3 @@
 Welcome to the https://github.com/Cristie/wheel[wheel] Wiki.
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
